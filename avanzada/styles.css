@@ -1,0 +1,71 @@
+body{
+  margin:0;
+  font-family:'Segoe UI', sans-serif;
+  background: linear-gradient(135deg,#000,#07197c);
+  color:white;
+}
+
+header{
+  text-align:center;
+  padding:20px;
+}
+
+#login{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+.login-box{
+  background:rgba(255,255,255,0.05);
+  padding:40px;
+  border-radius:20px;
+  width:300px;
+  text-align:center;
+}
+
+input{
+  width:100%;
+  padding:10px;
+  margin:10px 0;
+  border-radius:10px;
+  border:none;
+}
+
+button{
+  padding:10px;
+  border:none;
+  border-radius:10px;
+  background:#4f46e5;
+  color:white;
+  cursor:pointer;
+}
+
+button:hover{
+  transform:scale(1.05);
+}
+
+#app,#adminPanel{
+  display:none;
+  padding:20px;
+}
+
+.container{
+  display:flex;
+  flex-wrap:wrap;
+  gap:20px;
+  justify-content:center;
+}
+
+.card{
+  background:rgba(255,255,255,0.05);
+  padding:20px;
+  border-radius:15px;
+  min-width:300px;
+}
+
+canvas{
+  background:black;
+  width:100%;
+}
